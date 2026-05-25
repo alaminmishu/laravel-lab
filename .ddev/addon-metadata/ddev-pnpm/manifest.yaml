@@ -1,0 +1,9 @@
+name: ddev-pnpm
+repository: ddev/ddev-pnpm
+version: v1.3.0
+install_date: "2026-05-25T12:30:57+06:00"
+project_files:
+    - commands/web/pnpm
+    - web-build/Dockerfile.pnpm
+global_files: []
+removal_actions: []
